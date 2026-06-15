@@ -1,0 +1,6 @@
+nginx/logs/
+nginx/temp/
+*.log
+*.pid
+.DS_Store
+Thumbs.db
